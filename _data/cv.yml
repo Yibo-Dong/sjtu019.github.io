@@ -19,7 +19,7 @@ service:
   - { date: "2025", title: "Student Area Search Committee member", text: "National University of Singapore" }
   - { date: "2025", title: "Student volunteer", text: "ICFP/SPLASH 2025, co-host of the first outdoor hike" }
   - { date: "2025", title: "Artifact evaluation committee member", text: '<a href="https://cav2025ae.hotcrp.com/users/pc">CAV 2025</a>' }
-  - { date: "2025", title: "Reviewer and proofreader", text: 'Chinese translation of the classic book <i>Decision Procedures: An Algorithmic Point of View</i> by <a href="https://www.kroening.com/">Daniel Kroening</a> and <a href="https://oferstrichman.net.technion.ac.il/">Ofer Strichman</a>' }
+  - { date: "2025", title: "Reviewer and proofreader", text: 'Chinese translation of the classic book <i>Decision Procedures: An Algorithmic Point of View</i> by <a href="https://www.kroening.com/">Daniel Kroening</a> and <a href="https://oferstrichman.technion.ac.il/">Ofer Strichman</a>' }
 languages:
   - { title: Mandarin, text: Native }
   - { title: English, text: "Fluent, IELTS 8.0" }

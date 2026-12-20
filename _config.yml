@@ -184,6 +184,8 @@ exclude:
   - assets/bibliography/
   - _scripts/
   - bin/
+  - AGENT.md
+  - CLAUDE.md
   - CONTRIBUTING.md
   - CUSTOMIZE.md
   - Dockerfile

@@ -1,0 +1,8 @@
+// Plays 600 random maps through the homepage game. Usage: node _tools/test_game.js assets/trail/game.js 1280 850
+const fs=require('fs'),src=fs.readFileSync(process.argv[2],'utf8'),[W,Hh]=process.argv.slice(3).map(Number);
+const el={},ctx=new Proxy({},{get:(t,p)=>p in t?t[p]:p=='measureText'?()=>({width:30}):/Gradient/.test(p)?()=>({addColorStop(){}}):()=>{},set:(t,p,v)=>(t[p]=v,true)});
+const mk=id=>({id,style:{},getContext:()=>ctx,clientWidth:W,clientHeight:Hh,offsetTop:id=='bd'?420:200,offsetHeight:90,children:Array.from({length:3},()=>({style:{}})),getBoundingClientRect:()=>({left:0,top:0})});
+const root={dataset:{theme:'light'}},document={documentElement:root,getElementById:i=>el[i]??=mk(i),createElement:()=>mk('x')};let cb,tc;
+new Function('document','matchMedia','ResizeObserver','Path2D','devicePixelRatio','requestAnimationFrame','addEventListener',src)(document,()=>({matches:true}),class{constructor(c){cb=c}observe(){}},class{},1,()=>1,(n,f)=>{if(n=='themechange')tc=f});cb();
+const r={},steps={},T=Date.now();for(let i=0;i<600;i++){root.dataset.theme=i%2?'dark':'light';tc();el.neu.onclick();const a=el.res.textContent;const st=+(a.match(/\d+/)||[0])[0];steps[st]=(steps[st]||0)+1;let k=0;while(!el.hint.disabled&&k<30){el.hint.onclick();k++}const key=k+' trees, '+(/fewest possible/.test(el.sub.textContent)?'optimal':'NOT optimal');r[key]=(r[key]||0)+1}
+const before=el.res.textContent;root.dataset.theme='light';tc();for(let i=0;i<200;i++)el.c.onclick({clientX:Math.random()*W,clientY:Math.random()*Hh});console.log(W,'steps',steps,r,(Date.now()-T)/600+'ms each','switch:',before,'->',document.getElementById('res').textContent.slice(0,60));
