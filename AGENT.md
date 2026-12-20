@@ -16,6 +16,7 @@
 | 山坡上的三块路牌（SJTU、ECNU、NUS）            | `_layouts/trail-home.html` 里的 `#trail`             |
 | 样式、夜间配色                                 | `assets/trail/site.css`，夜间部分在文件末尾          |
 | 首页游戏和山坡画面                             | `assets/trail/game.js`                               |
+| 浏览器标签图标（猫头鹰）                       | `assets/trail/icon.svg`，改后同步更新 `assets/trail/icon-180.png` 和 `favicon.ico` |
 | 旧网址跳转                                     | `_data/redirects.yml`                                |
 
 改这些不会有效果（旧主题遗留）：`_bibliography/papers.bib`、`assets/json/resume.json`、`_news/`、`_posts/`、`_projects/`、`_data/socials.yml`，以及 `_layouts` 和 `_includes` 里的 `.liquid` 文件。
