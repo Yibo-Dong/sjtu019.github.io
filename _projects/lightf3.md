@@ -10,7 +10,7 @@ related_publications: false
 
 June.2022 -- June.2023 Supervised by Jianwen Li and Geguang Pu from ECNU.
 
-See: [*Talk*](https://2023.esec-fse.org/details/fse-2023-industry/15/LightF3-A-Lightweight-Fully-Process-Formal-Framework-for-Automated-Verifying-Railway), [*Demo*](https://github.com/Yibo-Dong/LightF3-illustration),[*Bench*](https://github.com/Yibo-Dong/InterlockingBench), [*Paper*](/assets/pdf/LightF3.pdf)
+See: [*Talk*](https://2023.esec-fse.org/details/fse-2023-industry/15/LightF3-A-Lightweight-Fully-Process-Formal-Framework-for-Automated-Verifying-Railway), [*Demo*](https://github.com/Yibo-Dong/LightF3-illustration), [*Bench*](https://github.com/Yibo-Dong/InterlockingBench), [*Paper*](/assets/pdf/FSE23.pdf)
 
 The formal verification of interlocking systems has long been an open problem due to the complexity of domain knowledge.
 

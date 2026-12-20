@@ -5,7 +5,7 @@
       "image": "",
       "email": "prodongf@gmail.com",
       "phone": "",
-      "url": "yibodong.tech",
+      "url": "https://yibodong.tech",
       "summary": "PhD student in Software Engineering at NUS with research focus on testing and verification.",
       "location": {
         "address": "",
@@ -79,6 +79,48 @@
     ],
     "publications": [
       {
+        "name": "Accelerating Multi-Property Verification via Inter Proof Reuse",
+        "publisher": "ICSE",
+        "releaseDate": "2027",
+        "url": "https://nus-test.github.io/publication/2027-icse-proof-reuse/",
+        "summary": "To appear."
+      },
+      {
+        "name": "SchemaScope: Benchmarking SQL Equivalence Checker Correctness via Constrained-Schema Certification",
+        "publisher": "SIGMOD",
+        "releaseDate": "2027",
+        "url": "https://nus-test.github.io/publication/2027-sigmod-schemascope/",
+        "summary": "To appear."
+      },
+      {
+        "name": "Teaching Software Engineering through a Conservation Citizen-Science Project",
+        "publisher": "ICSE-SEET",
+        "releaseDate": "2027",
+        "url": "https://nus-test.github.io/publication/2027-icse-seet-citizen-science/",
+        "summary": "To appear. Co-first author."
+      },
+      {
+        "name": "Diagnosing Performance Differences in Model Checkers via Runtime-Guided Problem Generation",
+        "publisher": "ASE",
+        "releaseDate": "2025",
+        "url": "https://yibodong.tech/assets/pdf/ASE25.pdf",
+        "summary": "A feedback-guided generator of small hardware model checking problems that reveal performance differences between checkers."
+      },
+      {
+        "name": "Unleash the Hidden Power of CAR-Based Model Checking Through Dynamic Traversal",
+        "publisher": "TASE",
+        "releaseDate": "2025",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-98208-8_22",
+        "summary": "A dynamic state traversal strategy that reduces redundant computation in CAR."
+      },
+      {
+        "name": "Accelerating CAR-based Model-Checking with Multiple Unsatisfiable Cores",
+        "publisher": "SPIN",
+        "releaseDate": "2025",
+        "url": "https://yibodong.tech/assets/pdf/SPIN25.pdf",
+        "summary": "Generating multiple unsatisfiable cores in linear time to accelerate CAR."
+      },
+      {
         "name": "Revisiting Assumptions Ordering in CAR-Based Model Checking",
         "publisher": "TCAD",
         "releaseDate": "2025",
@@ -90,7 +132,7 @@
         "publisher": "FSE",
         "releaseDate": "2023",
         "url": "https://dl.acm.org/doi/10.1145/3611643.3613874",
-        "summary": "A framework for formal verification of railway interlocking systems using model checking."
+        "summary": "A framework for formal verification of railway interlocking systems using model checking. Co-first author."
       }
     ],
     "teaching": [

@@ -9,7 +9,7 @@ last_name: Dong
 email: prodongf@gmail.com
 # contact_note: >
 #   Ping me at prodongf@gmail.com
-description: 
+description: Yibo Dong is a PhD student at the National University of Singapore (NUS) working on software testing and formal verification.
 # > # the ">" symbol means to ignore newlines until "footer_text:"
 # A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
@@ -20,6 +20,7 @@ keywords:
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
+timezone: Asia/Singapore # used for displayed dates and post URLs
 url: https://yibodong.tech # the base hostname & protocol for your site
 baseurl:
 last_updated: true # set to true if you want to display last updated in the footer
@@ -66,7 +67,7 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
 og_image: # The site-wide (default for all links) Open Graph preview image
 
@@ -265,8 +266,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Dong]
+  first_name: [Yibo, Y.]
 
   style: apa
   locale: en
@@ -288,6 +289,8 @@ scholar:
   query: "@*"
   group_by: year
   group_order: descending
+  sort_by: year,accepted # "accepted" (YYYY-MM-DD) in papers.bib orders papers within a year
+  order: descending
 
 # Display different badges withs stats for your publications
 # Customize badge behavior in _layouts/bib.liquid
@@ -302,6 +305,7 @@ filtered_bibtex_keywords:
   [
     abbr,
     abstract,
+    accepted,
     additional_info,
     altmetric,
     annotation,

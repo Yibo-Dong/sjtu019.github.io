@@ -29,7 +29,9 @@
   </footer>
 {% endif %}
 
-<!-- 访客地图统计 -->
-<div style="width:600px; margin: 0 auto; text-align:center;">
+<!-- 访客地图统计（仅首页） -->
+{% if page.url == '/' %}
+<div style="width: 100%; max-width: 300px; margin: 0 auto; text-align: center;">
   <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=uPei8bWb9abBe6c8TNkGmGbiSjNsaoSwdTYiiNWSgx4&cl=ffffff&w=a"></script>
 </div>
+{% endif %}

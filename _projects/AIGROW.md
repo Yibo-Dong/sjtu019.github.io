@@ -24,7 +24,6 @@ AIGROW addresses these issues with a **runtime-guided generation process**:
 - Demonstrated how tiny generated problems can reveal **algorithmic weaknesses** and inspire breakthroughs.
 
 ### Resources
-- 📦 [GitHub Artifact Repository](https://github.com/AnonymousAccO-O-O/AIGROW-artifact)  
 - 📦 [Docker Image](https://doi.org/10.5281/zenodo.16948503)
 
 ---

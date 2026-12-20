@@ -1,15 +1,16 @@
 ---
 layout: page
 title: SuperCAR
-description: A parallel bit-level safety model checker
+description: A parallel hardware safety model checker
 img: /assets/img/hwmcc24_cdf_aiger.png
 importance: 1
 category: master
 related_publications: false
 ---
-Together with Yechuan Xia, we implemented a model checker portfolio, parallel running different variants containing optimizations proposed before, and took part in the AIGER track in the [HWMCC competition this year](https://hwmcc.github.io/2024/).
+Together with Yechuan Xia, we implemented a model checker portfolio, parallel running different variants containing optimizations proposed before, and took part in the [Hardware Model Checking Competition (HWMCC)](https://hwmcc.github.io/).
 
-SuperCAR **won a bronze medal** in the AIGER track this year!
+- [HWMCC'25](https://hwmcc.github.io/2025/): **silver medal** in the word-level track without arrays and **bronze medal** in the bit-level track.
+- [HWMCC'24](https://hwmcc.github.io/2024/): **bronze medal** in the AIGER track.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">

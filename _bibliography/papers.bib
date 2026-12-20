@@ -1,8 +1,38 @@
 ---
 ---
 
+@inproceedings{dong2027proofreuse,
+  accepted={2026-12-19},
+  title={Accelerating Multi-Property Verification via Inter Proof Reuse},
+  author={Dong, Yibo and Zhang, Ruihan and Rigger, Manuel},
+  booktitle={Proceedings of the 49th International Conference on Software Engineering (ICSE 2027)},
+  year={2027},
+  abbr={ICSE},
+  selected={true}
+}
+
+@article{dong2027schemascope,
+  accepted={2026-12-13},
+  title={SchemaScope: Benchmarking SQL Equivalence Checker Correctness via Constrained-Schema Certification},
+  author={Dong, Yibo and Zhang, Ruihan and Rigger, Manuel},
+  journal={Proceedings of the ACM on Management of Data (SIGMOD 2027)},
+  year={2027},
+  abbr={SIGMOD},
+  selected={true}
+}
+
+@inproceedings{zhang2027teaching,
+  accepted={2026-12-18},
+  title={Teaching Software Engineering through a Conservation Citizen-Science Project},
+  author={Zhang*, Yifan and Dong*, Yibo and Kafle, Dipesh and Li, Ningke and Feng, Yueyang and Ang, Andie and Rigger, Manuel},
+  booktitle={Proceedings of the 49th International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET 2027)},
+  year={2027},
+  abbr={ICSE-SEET},
+  annotation={* Equal contribution}
+}
+
 @inproceedings{dzxccmlp23,
-author = {Yibo Dong and Xiaoyu Zhang and Yicong Xu and Chang Cai and Yu Chen and Weikai Miao and Jianwen Li and Geguang Pu},
+author = {Yibo Dong* and Xiaoyu Zhang* and Yicong Xu and Chang Cai and Yu Chen and Weikai Miao and Jianwen Li and Geguang Pu},
 title = {LightF3: A Lightweight Fully-Process Formal Framework for Automated Verifying Railway Interlocking Systems},
 year = {2023},
 isbn = {9798400703270},
@@ -22,11 +52,13 @@ keywords = {Formal Methods, Interlocking Systems, Model Checking},
 location = {San Francisco, CA, USA},
 series = {ESEC/FSE 2023},
 abbr = {ESEC/FSE},
+annotation = {* Equal contribution},
 pdf = {FSE23.pdf},
 artifact = {https://dl.acm.org/do/10.1145/3580405/full/}
 }
 
 @ARTICLE{dong2025revisiting,
+  accepted={2025-03-08},
   author={Dong, Yibo and Chen, Yu and Li, Jianwen and Pu, Geguang and Strichman, Ofer},
   journal={IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems}, 
   title={Revisiting Assumptions Ordering in CAR-Based Model Checking}, 
@@ -39,15 +71,16 @@ artifact = {https://dl.acm.org/do/10.1145/3580405/full/}
   pages={4032-4037},
   keywords={Automobiles;Model checking;Runtime;Safety;Vectors;Training;Integrated circuits;Hardware;Formal verification;Design automation;Complementary approximate reachability (CAR);hardware verification;model checking},
   doi={10.1109/TCAD.2025.3551658},
-  abs={Model checking is an automatic formal verification technique that is widely used in hardware verification. The state-of-the-art complete model-checking techniques, based on IC3/PDR and its general variant CAR, are based on computing symbolically sets of under- and over-approximating state sets (called “frames”) with multiple calls to a SAT solver. The performance of those techniques is sensitive to the order of the assumptions with which the SAT solver is invoked, because it affects the unsatisfiable cores that it emits if the formula is unsatisfiable—which the solver emits when the formula is unsatisfiable—that crucially affect the search process. This observation was previously published (Dureja et al., 2020), where two partial assumption ordering strategies, intersection and rotation were suggested (partial in the sense that they determine the order of only a subset of the literals). In this article we extend and improve these strategies based on an analysis of the reason for their effectiveness. We prove that intersection is effective because of what we call locality of the cores, and our improved strategy is based on this observation. We conclude our paper with an extensive empirical evaluation of the various ordering techniques. One of our strategies, Hybrid-CAR, which switches between strategies at runtime, not only outperforms other, fixed ordering strategies, but also outperforms other state-of-the-art bug-finding algorithms, such as ABC-BMC.},
+  abstract={Model checking is an automatic formal verification technique that is widely used in hardware verification. The state-of-the-art complete model-checking techniques, based on IC3/PDR and its general variant CAR, are based on computing symbolically sets of under- and over-approximating state sets (called “frames”) with multiple calls to a SAT solver. The performance of those techniques is sensitive to the order of the assumptions with which the SAT solver is invoked, because it affects the unsatisfiable cores that it emits if the formula is unsatisfiable—which the solver emits when the formula is unsatisfiable—that crucially affect the search process. This observation was previously published (Dureja et al., 2020), where two partial assumption ordering strategies, intersection and rotation were suggested (partial in the sense that they determine the order of only a subset of the literals). In this article we extend and improve these strategies based on an analysis of the reason for their effectiveness. We prove that intersection is effective because of what we call locality of the cores, and our improved strategy is based on this observation. We conclude our paper with an extensive empirical evaluation of the various ordering techniques. One of our strategies, Hybrid-CAR, which switches between strategies at runtime, not only outperforms other, fixed ordering strategies, but also outperforms other state-of-the-art bug-finding algorithms, such as ABC-BMC.},
   pdf = {TCAD25.pdf},
-  artifact = {https://github.com/AnonymousAccO-O-O/HybridCAR},
   supp = {https://arxiv.org/abs/2411.00026}
 }
 
 
-@article{dong2025accelerating,
+@inproceedings{dong2025accelerating,
+  accepted={2025-03-26},
   title={Accelerating CAR-based Model-Checking with Multiple Unsatisfiable Cores},
+  booktitle={Proceedings of the International Symposium on Model Checking Software (SPIN 2025)},
   year={2025},
   abbr = {SPIN},
   author={Dong, Yibo and Wu, Xiwei and Li, Jianwen and Pu, Geguang and Strichman, Ofer},
@@ -77,10 +110,12 @@ it contributes to the state-of-the-art}
 }
 
 @InProceedings{dong2026diagnosing,
+  accepted={2025-09-25},
   title={Diagnosing Performance Differences in Model Checkers via Runtime-Guided Problem Generation},
+  booktitle={Proceedings of the 40th IEEE/ACM International Conference on Automated Software Engineering (ASE 2025)},
   year={2025},
   abbr={ASE},
-  author={Dong, Yibo and Xu, Yicong, and Deng, Wenjing and Yu, Chen and Zhang, Xiaoyu and Li, Jianwen and Zhang, Chengyu and Pu, Geguang},
+  author={Dong, Yibo and Xu, Yicong and Deng, Wenjing and Chen, Yu and Zhang, Xiaoyu and Li, Jianwen and Zhang, Chengyu and Pu, Geguang},
   selected={true},
   pdf = {ASE25.pdf},
   artifact= {https://zenodo.org/records/16948503},
@@ -89,6 +124,7 @@ it contributes to the state-of-the-art}
 }
 
 @InProceedings{dong2025unleash,
+  accepted={2025-04-06},
 author="Dong, Yibo
 and Chen, Yu
 and Li, Jianwen
