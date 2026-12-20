@@ -1,0 +1,1 @@
+{%- for a in include.p.authors -%}{%- assign n = a | remove: "*" | remove: "†" -%}{%- assign m = a | remove: n -%}{%- if n == "Yibo Dong" -%}<b>{{ n }}</b>{%- else -%}{{ n }}{%- endif -%}{%- if m != "" -%}<sup>{{ m }}</sup>{%- endif -%}{%- unless forloop.last -%}, {% endunless -%}{%- endfor -%}

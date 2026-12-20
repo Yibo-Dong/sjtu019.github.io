@@ -1,9 +1,6 @@
 ---
-layout: page
-title: posts
+layout: redirect
 permalink: /blog/
-latest_posts:
-  enabled: true # required by latest_posts.liquid; no limit, so all posts are listed
+redirect_to: "/news/"
+sitemap: false
 ---
-
-{% include latest_posts.liquid %}

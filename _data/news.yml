@@ -1,0 +1,17 @@
+# Newest first. The homepage shows the first 8; /news/ shows all of them.
+- { date: "19 Dec 2026", text: '<b>Inter Proof Reuse</b> accepted at <a href="/proj/IPR/">ICSE 2027</a>.' }
+- { date: "18 Dec 2026", text: '<b>Conservation citizen science in SE teaching</b> accepted at <a href="/proj/CitizenScience/">ICSE-SEET 2027</a>.' }
+- { date: "13 Dec 2026", text: '<b>SchemaScope</b> accepted at <a href="/proj/SchemaScope/">SIGMOD 2027</a>.' }
+- { date: "1 Dec 2026", text: 'Presented SchemaScope at the <a href="https://sg-pl-summit.github.io/">Singapore PL Summit 2026</a>.' }
+- { date: "26 Oct 2026", text: 'DoltHub <a href="https://www.dolthub.com/blog/2026-10-26-wine/">wrote about WINE</a>, our work on finding correctness bugs in SQL window functions.' }
+- { date: "21 Nov 2025", text: 'Gave a talk on understanding and optimizing hardware model checking at the <a href="https://sg-pl-summit.github.io/2025/">Singapore PL Summit 2025</a>.' }
+- { date: "7 Nov 2025", text: 'Joined the Student Area Search Committee of NUS.' }
+- { date: "18 Oct 2025", text: '<a href="/proj/SuperCAR/">SuperCAR</a> won one silver and one bronze medal at HWMCC 2025 (<a href="https://hwmcc.github.io/2025/hwmcc25slides.pdf">slides</a>).' }
+- { date: "12 Oct 2025", text: 'Student volunteer at ICFP/SPLASH 2025 in Singapore.' }
+- { date: "11 Oct 2025", text: 'Co-hosted the <a href="https://2025.splashcon.org/attending/outdoors-activities">first hike</a> of the OOPSLA 2025 outdoor track with Ningke. Nice to meet so many interesting people, and the cute colugos!' }
+- { date: "25 Sep 2025", text: '<b>AIGROW</b> accepted at <a href="/proj/AIGROW/">ASE 2025</a>.' }
+- { date: "4 Aug 2025", text: 'Arrived in Singapore and started my PhD at NUS.' }
+- { date: "6 Apr 2025", text: '<b>Dynamic traversal for CAR</b> accepted at <a href="/proj/CAR-DT/">TASE 2025</a>.' }
+- { date: "27 Mar 2025", text: 'Serving on the <a href="https://cav2025ae.hotcrp.com/users/pc">artifact evaluation committee</a> of CAV 2025.' }
+- { date: "26 Mar 2025", text: '<b>Multiple unsatisfiable cores</b> accepted at <a href="/proj/mUC/">SPIN 2025</a>.' }
+- { date: "8 Mar 2025", text: '<b>Assumptions ordering</b> accepted at <a href="/proj/HybridCAR/">IEEE TCAD</a>.' }

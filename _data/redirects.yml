@@ -1,0 +1,23 @@
+# old address: new address
+/projects/AIGROW.html: /proj/AIGROW/
+/projects/lightf3.html: /proj/LightF3/
+/projects/literal_ordering.html: /proj/HybridCAR/
+/projects/superCAR.html: /proj/SuperCAR/
+/projects/autocorrect.html: /proj/ProofGrader/
+/projects/decomposeC.html: /proj/SplitC/
+/projects/extendCompertC.html: /proj/VST-IDE/
+/announcements/2025/03/26/cav25-aepc.html: /news/
+/announcements/2025/10/11/oopsla-hike.html: /news/
+/announcements/2025/10/11/oopsla-SV.html: /news/
+/announcements/2025/10/17/hwmcc.html: /proj/SuperCAR/
+"/news/TCAD'25.html": /news/
+"/news/SPIN'25.html": /news/
+"/news/CAV'25_PC.html": /news/
+"/news/TASE'25.html": /news/
+"/news/NUS'25.html": /news/
+"/news/ASE'25.html": /news/
+"/news/ASC'25_PC.html": /news/
+"/news/SG_PL_Summit'25.html": /news/
+/blog/2025/index.html: /news/
+/blog/tag/service/index.html: /news/
+/blog/category/announcements/index.html: /news/

@@ -1,0 +1,26 @@
+"""Covers for the projects without a paper."""
+OUT=__file__.rsplit('/_tools/',1)[0]+'/assets/trail/cover/'
+T=['M-4 0C-2-30-3-50-4-64H4C3-50 3-30 6 0Z','M-46-62C-56-84-34-104-20-100-12-124 24-122 28-100 50-102 58-74 42-60 24-50-30-50-46-62Z','M-30-82C-28-96-14-102-4-98 4-112 22-108 22-98 8-96-8-78-30-82Z']
+MID=('#17463f','#1f6559','#358070');FAR=('#4d7a6e','#5f9284','#78a894')
+G=lambda x,y,s,b,r=0:f'<g transform="translate({x} {y}) rotate({r}) scale({s})">{b}</g>'
+tree=lambda x,y,s,c=MID:G(x,y,s,''.join(f'<path d="{p}" fill="{f}"/>' for p,f in zip(T,c)))
+P=lambda d,f:f'<path d="{d}" fill="{f}"/>'
+R=lambda x,y,w,h,f,r=0:f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{f}"/>'
+C=lambda x,y,r,f:f'<circle cx="{x}" cy="{y}" r="{r}" fill="{f}"/>'
+L=lambda d,c,w,e='':f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {e}/>'
+def save(n,sky,title,b): open(OUT+n+'.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img"><title>{title}</title><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="{sky[0]}"/><stop offset="1" stop-color="{sky[1]}"/></linearGradient><linearGradient id="h" x2="0" y2="1"><stop stop-color="#2f7a6d"/><stop offset="1" stop-color="#4d9a82"/></linearGradient></defs><rect width="640" height="300" fill="url(#s)"/>{b}</svg>')
+AP=('#ffc7a0','#fff0dc');MT=('#bfe0d2','#f3faf0');DK=('#f3a98c','#ffdcbd')
+hill=lambda d:P(d+'V300H0Z','url(#h)')
+def car(c,d): return P('M-78-14C-80-34-66-40-48-42-34-62-18-68 8-68 32-68 44-56 54-42 74-40 82-30 80-14Z',c)+P('M-34-43C-24-56-14-60-2-60V-43Z','#0e3034')+P('M5-60C24-60 34-54 42-43H5Z','#0e3034')+R(-80,-20,161,8,d,4)+C(72,-30,5,'#ffe08a')+''.join(C(x,-10,15,'#0e3034')+C(x,-10,6.5,'#ffc7a0') for x in(-44,46))
+wind=lambda x,y:L(f'M{x} {y}h-34M{x-8} {y+14}h-44','#fff0dc',5)
+flag=''.join(R(x*13,y*13,13,13,'#0e3034' if (x+y)%2 else '#fff6e6') for x in range(5) for y in range(4))
+save('SuperCAR',DK,'Three cars racing in parallel lanes towards a chequered flag',tree(90,120,.6,FAR)+tree(250,112,.5,FAR)+tree(420,112,.55,FAR)+hill('M0 116C180 96 420 126 640 100')+P('M0 136H640V300H0Z','#3b4a4d')+L('M10 190H640M10 244H640','#fff0dc',5,'stroke-dasharray="26 22"')+R(0,132,640,6,'#fff0dc')+''.join(R(560+13*(i%2),138+i*13.5,13,13.5,'#fff6e6') for i in range(12))+R(588,40,7,100,'#5f3722',3)+G(595,40,.62,flag)
+ +wind(318,158)+G(420,184,.78,car('#fff6e6','#e6c3a3'))+wind(126,208)+G(250,240,.9,car('#358070','#17463f'))+wind(268,262)+G(402,294,1.02,car('#ff8548','#b8431c')))
+lines=lambda x,y,w,n,c='#e0cdb4',g=17:''.join(R(x,y+i*g,w*k,6,c,3) for i,k in zip(range(n),(1,.8,.92,.6,.86,.7)))
+save('ProofGrader',AP,'A page of handwritten proof with a tick and a pencil',C(540,66,34,'#fff6e6')+hill('M0 214C180 190 440 226 640 198')+tree(64,236,.85)+tree(586,232,.95)+G(270,158,1,R(-96,-120,196,244,'#e6c3a3',8)+R(-100,-124,196,244,'#fff6e6',8)+L('M-72-124V120','#ffb08a',3)+lines(-58,-98,136,4)+L('M-52-12h30M-37-24v24M-6-18l22 0M-6-8l22 0M34-24 52 2M52-24 34 2','#1f6559',5)+lines(-58,22,136,4),-5)
+ +G(418,176,1,C(0,0,50,'#0f4a4b')+L('M-22 2-6 20 24-18','#fff6e6',12))+G(350,262,1,P('M0 0 24-9V9Z','#fff0dc')+P('M0 0 9-3.5V3.5Z','#2b1712')+R(24,-9,112,18,'#ff8548')+R(24,-3,112,6,'#e8643a')+R(136,-9,10,18,'#d9c9b5')+R(146,-9,16,18,'#b8431c',4),-28))
+code=lambda: ''.join(R(x,y,w,9,c,4) for x,y,w,c in[(0,0,62,'#ff9a63'),(70,0,90,'#8db5a6'),(22,24,96,'#fff0dc'),(126,24,40,'#8db5a6'),(22,96,74,'#fff0dc'),(104,96,64,'#8db5a6'),(22,120,120,'#fff0dc'),(0,144,30,'#ff9a63')])
+save('VST-IDE',MT,'A code editor with a highlighted annotation that leads to a verified proof',hill('M0 216C180 194 440 228 640 200')+tree(56,240,.85)+tree(592,236,.9)+R(120,38,290,220,'#0a3536',12)+R(120,34,290,218,'#0f4a4b',12)+P('M120 58V46a12 12 0 0 1 12-12H398a12 12 0 0 1 12 12V58Z','#1f6559')+''.join(C(138+i*16,46,4.5,c) for i,c in enumerate(('#ff8548','#ffe08a','#8db5a6')))+G(146,78,1,code())+R(158,124,224,34,'#ff8548',7)+R(170,134,118,7,'#fff6e6',3)+R(170,146,82,5,'#ffd9bd',2)
+ +L('M390 141C430 141 430 141 452 141','#b8431c',7)+L('m442 129 14 12-14 12','#b8431c',7)+P('M512 74 566 92V142C566 180 540 202 512 214 484 202 458 180 458 142V92Z','#e6c3a3')+P('M512 70 566 88V138C566 176 540 198 512 210 484 198 458 176 458 138V88Z','#fff6e6')+L('M488 138 506 158 540 118','#1f6559',12))
+def half(m): return G(0,0,1,P('M0-74A74 74 0 0 0 0 74Z','#5f3722')+P('M0-67A67 67 0 0 0 0 67Z','#f2cfa6')+P('M0-52A52 52 0 0 0 0 52V45A45 45 0 0 1 0-45Z','#e0b183')+P('M0-34A34 34 0 0 0 0 34V27A27 27 0 0 1 0-27Z','#e0b183')+P('M0-14A14 14 0 0 0 0 14Z','#ff7a3d')).replace('scale(1)',f'scale({m} 1)')
+save('SplitC',AP,'An axe splitting a log into two halves',C(116,70,32,'#fff6e6')+tree(540,140,.6,FAR)+tree(596,136,.75,FAR)+hill('M0 166C180 146 440 176 640 150')+tree(70,236,.9)+tree(590,246,.95)+'<ellipse cx="320" cy="270" rx="150" ry="17" fill="#1f6559"/>'+G(292,194,1,half(1),-11)+G(348,194,1,half(-1),11)+G(320,112,1,P('M-9-92H9L7 10H-7Z','#7a4a2e')+P('M0-92H9L7 10H0Z','#5f3722')+P('M-44-6C-40 18-18 42 0 62 18 42 40 18 44-6 20-14-20-14-44-6Z','#a9b8bb')+P('M0-12C20-14 34-10 44-6 40 18 18 42 0 62Z','#8c9da1')+P('M-32 22C-22 38-10 50 0 62 10 50 22 38 32 22 12 34-12 34-32 22Z','#e8eeee')))

@@ -9,7 +9,7 @@ last_name: Dong
 email: prodongf@gmail.com
 # contact_note: >
 #   Ping me at prodongf@gmail.com
-description: Yibo Dong is a PhD student at the National University of Singapore (NUS) working on software testing and formal verification.
+description: Yibo Dong is a PhD student at the National University of Singapore, making the software world more reliable through testing and formal verification.
 # > # the ">" symbol means to ignore newlines until "footer_text:"
 # A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
@@ -147,14 +147,9 @@ newsletter:
 # -----------------------------------------------------------------------------
 
 collections:
-  books:
+  proj: # one file per paper or project; the homepage, the CV and /proj/... all read these
     output: true
-  news:
-    defaults:
-      layout: post
-    output: true
-  projects:
-    output: true
+    permalink: /proj/:path/ # :path keeps capitals, e.g. /proj/IPR/
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
@@ -174,8 +169,20 @@ kramdown:
       start_line: 1
 
 # Includes & excludes
-include: ["_pages", "_scripts"]
+include: ["_pages"]
 exclude:
+  - _posts # replaced by _data/news.yml
+  # files of the old theme that no page uses any more (kept in the repository, not published)
+  - assets/css/
+  - assets/js/
+  - assets/plotly/
+  - assets/jupyter/
+  - assets/fonts/
+  - assets/webfonts/
+  - assets/audio/
+  - assets/html/
+  - assets/bibliography/
+  - _scripts/
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
@@ -221,6 +228,11 @@ plugins:
 # Sitemap settings
 defaults:
   - scope:
+      path: ""
+      type: proj
+    values:
+      layout: trail-proj
+  - scope:
       path: "assets"
     values:
       sitemap: false
@@ -234,7 +246,7 @@ sass:
 
 jekyll-minifier:
   compress_javascript: false # set to false since we are using terser as the js minifier
-  exclude: ["robots.txt", "assets/js/search/*.js"]
+  exclude: ["robots.txt", "assets/js/search/*.js", "assets/trail/site.css"]
 
 # -----------------------------------------------------------------------------
 # Terser
@@ -250,13 +262,11 @@ terser:
 
 jekyll-archives:
   posts:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
+    enabled: [] # was [year, tags, categories]; enables year, tag and category archives (remove if you need to disable one of them).
     permalinks:
       year: "/blog/:year/"
       tags: "/blog/:type/:name/"
       categories: "/blog/:type/:name/"
-  books:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
 
 display_tags: ["formatting", "images", "links", "math", "code", "blockquotes"] # these tags will be displayed on the front page of your blog
 display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
@@ -354,7 +364,7 @@ external_links:
 # MAKE SURE imagemagick is installed and on your PATH before enabling imagemagick. In a terminal, run:
 #   convert -version
 imagemagick:
-  enabled: true # enables responsive images for your site (recommended, see https://github.com/alshedivat/al-folio/issues/537)
+  enabled: false # the new design does not use resized images; off keeps builds fast
   widths:
     - 480
     - 800

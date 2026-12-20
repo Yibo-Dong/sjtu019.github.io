@@ -1,7 +1,5 @@
 ---
-layout: page
-title: news
+layout: trail-news
+title: News
 permalink: /news/
 ---
-
-{% include news.liquid %}
