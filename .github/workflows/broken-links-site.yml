@@ -1,9 +1,8 @@
 name: Check for broken links on site
 
+# Check of the old al-folio theme. Run by hand only; deploy.yml checks the links of the new site.
 on:
-  workflow_run:
-    workflows: [Deploy site]
-    types: [completed]
+  workflow_dispatch:
 
 jobs:
   check-links-on-site:

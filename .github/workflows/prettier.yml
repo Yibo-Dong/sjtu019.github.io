@@ -1,14 +1,8 @@
 name: Prettier code formatter
 
+# Check of the old al-folio theme. Run by hand only; deploy.yml checks the links of the new site.
 on:
-  pull_request:
-    branches:
-      - master
-      - main
-  push:
-    branches:
-      - master
-      - main
+  workflow_dispatch:
 
 jobs:
   check:

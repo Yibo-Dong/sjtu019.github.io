@@ -72,6 +72,8 @@ python3 _tools/check_links.py _site                      # 站内链接，区分
 node _tools/test_game.js assets/trail/game.js 1280 850   # 改过游戏才需要
 ```
 
+发布时也会跑链接检查，有坏链接就停止发布，线上保持原样。
+
 页面改动要在电脑和手机宽度下各看一遍，白天和夜间都要看。改了 CV 再看一下打印效果：白底，两页左右。
 
 ## 约定
